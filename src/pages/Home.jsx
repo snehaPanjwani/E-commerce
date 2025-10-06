@@ -9,7 +9,7 @@ function Home() {
         <h1 className="text-4xl font-bold text-pink-600 mb-8 text-center">
           👕 KidsEarth
         </h1>
-        <div className="grid grid-cols-4 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-2 justify-center">
+        <div className="grid grid-cols-2 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-4 justify-center">
           {products.map((product) => (
             <ProductCard key={product.id} product={product} />
           ))}
